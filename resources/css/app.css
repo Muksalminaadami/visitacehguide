@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Fraunces', Georgia, Cambria, 'Times New Roman', serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    --color-canvas: #f4f6f4;
+    --color-surface: #ffffff;
+    --color-mist: #edf2ef;
+    --color-line: #dce4df;
+    --color-ink: #1e2a26;
+    --color-muted: #5a6b64;
+    --color-pine: #1f5e4d;
+    --color-pine-hover: #184b3d;
+    --color-bronze: #8a6232;
+}
+
+@layer base {
+    html,
+    body {
+        background-color: var(--color-canvas);
+        color: var(--color-ink);
+        font-family: var(--font-sans);
+        overflow-x: clip;
+    }
+}
+
+.leaflet-container img {
+    max-width: none !important;
+}
+
+.leaflet-tile-pane {
+    filter: saturate(0.75) brightness(1.02) contrast(0.96);
+}
+
+.visitaceh-pin {
+    background: transparent;
+    border: 0;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

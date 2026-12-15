@@ -1,0 +1,338 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Kelompok HELIO P22 - visitacehguide.ct.ws" version="24.7.17">
+  <diagram id="wf-beranda" name="Wireframe Beranda Desktop &amp; Mobile">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1760" pageHeight="1120" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;Wireframe Antarmuka Utama — Halaman Direktori Wisata &amp; Peta Sebaran&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:11px;color:#5A6B64'&gt;Sesuai destinations/index.blade.php, layouts/app.blade.php &amp; Data Aktual Database (8 Destinasi, 4 Wilayah)  ·  Kelompok HELIO P22  ·  visitacehguide.ct.ws&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#A8B8B0;fontColor=#1E2A26;fontSize=15.5;align=left;spacingLeft=18;" vertex="1" parent="1">
+          <mxGeometry x="40" y="24" width="1680" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4F6F4;strokeColor=#A8B8B0;strokeWidth=1.8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="105" width="1070" height="975" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="DESKTOP VIEW (lg: &gt;= 1024px)  ·  GET /  ·  visitacehguide.ct.ws" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1E2A26;strokeColor=#1E2A26;fontColor=#FFFFFF;fontSize=11;align=left;spacingLeft=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="105" width="1070" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="56" y="150" width="1038" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b&gt;VisitAceh Guide&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#5A6B64'&gt;PANDUAN WISATA ACEH&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="68" y="156" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;b&gt;&lt;u&gt;Direktori Wisata&lt;/u&gt;&lt;/b&gt; &amp;nbsp;&amp;nbsp;&amp;middot;&amp;nbsp;&amp;nbsp; Peta Sebaran &amp;nbsp;&amp;nbsp;&amp;middot;&amp;nbsp;&amp;nbsp; Daftar Kunjungan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#5A6B64;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="340" y="160" width="440" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Panduan Saku [ 2 ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="930" y="159" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="56" y="208" width="1038" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="&lt;font style='font-size:9px;color:#1F5E4D'&gt;&lt;b&gt;DIREKTORI LAPANGAN · PROVINSI ACEH&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Panduan praktis sebelum melangkah ke destinasi Aceh.&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9.5px;color:#5A6B64'&gt;Temukan kondisi akses jalan, ketersediaan musala &amp;amp; toilet, tarif masuk, aturan etika syariat setempat, dan rute transportasi umum menuju lokasi.&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#1E2A26;fontSize=12.5;" vertex="1" parent="1">
+          <mxGeometry x="72" y="214" width="610" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="DESTINASI&lt;br&gt;&lt;b style='font-size:16px;color:#1F5E4D'&gt;8&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="710" y="220" width="110" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="WILAYAH&lt;br&gt;&lt;b style='font-size:16px;color:#1E2A26'&gt;4&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="832" y="220" width="110" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="DISIMPAN&lt;br&gt;&lt;b style='font-size:16px;color:#8A6232'&gt;2&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="954" y="220" width="120" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="56" y="304" width="1038" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="Saring Destinasi &amp;amp; Fasilitas" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#1E2A26;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="72" y="310" width="280" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="Reset (1)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1002" y="311" width="76" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="Masjid Raya, Pantai Iboih, Takengon..." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFBF9;strokeColor=#DCE4DF;fontColor=#5A6B64;fontSize=10;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="72" y="338" width="405" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="Semua Wilayah  v" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFBF9;strokeColor=#DCE4DF;fontColor=#5A6B64;fontSize=10;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="492" y="338" width="255" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="Semua Kategori  v" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFBF9;strokeColor=#DCE4DF;fontColor=#5A6B64;fontSize=10;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="762" y="338" width="316" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="[v] Ada Musala" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F5E4D;strokeColor=#1F5E4D;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="72" y="384" width="112" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="[ ] Ada Toilet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="194" y="384" width="105" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="[ ] Area Parkir" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="309" y="384" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="[ ] Akses Mobil" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="429" y="384" width="115" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="[ ] Ramah Keluarga" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="554" y="384" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="25" value="TERAPKAN FILTER" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F5E4D;strokeColor=#1F5E4D;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="928" y="384" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="26" value="Daftar Destinasi (8 lokasi)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#1E2A26;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="56" y="440" width="320" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="27" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="56" y="470" width="286" height="286" as="geometry" />
+        </mxCell>
+        <mxCell id="28" value="HEADER #EDF2EF (atau Foto 16:9 jika ada)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="66" y="480" width="266" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="29" value="&lt;b style='color:#1F5E4D;font-size:8.5px'&gt;01 · KABUPATEN ACEH TENGAH&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:8.5px;color:#5A6B64'&gt;Koordinat: 4.6473, 96.8079&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;" vertex="1" parent="1">
+          <mxGeometry x="66" y="518" width="266" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="&lt;b&gt;Bukit Pantan Terong&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#5A6B64'&gt;Wisata Alam &amp;amp; Dataran Tinggi&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontColor=#1E2A26;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="66" y="550" width="266" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="31" value="TIKET MASUK: &lt;b style='color:#1F5E4D'&gt;Rp 10.000&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="66" y="592" width="130" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="32" value="JAM: 05.30 - 18.00 WIB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="202" y="592" width="130" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="33" value="• Ada Musala &amp;nbsp;&amp;nbsp;&amp;nbsp; • Ada Toilet&lt;br&gt;• Area Parkir &amp;nbsp;&amp;nbsp;&amp;nbsp; • Akses Mobil&lt;br&gt;&lt;s style='color:#96A39D'&gt;• Ramah Keluarga&lt;/s&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontColor=#1E2A26;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="66" y="632" width="266" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="34" value="Lihat Panduan &amp;rarr;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E2A26;strokeColor=#1E2A26;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="66" y="686" width="178" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="35" value="Pin Peta" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="252" y="686" width="80" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="36" value="Tersimpan di Daftar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F5E4D;strokeColor=#1F5E4D;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="66" y="720" width="266" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="37" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="356" y="470" width="286" height="286" as="geometry" />
+        </mxCell>
+        <mxCell id="38" value="HEADER #EDF2EF (atau Foto 16:9 jika ada)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="366" y="480" width="266" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="39" value="&lt;b style='color:#1F5E4D;font-size:8.5px'&gt;02 · KABUPATEN ACEH TENGAH&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:8.5px;color:#5A6B64'&gt;Koordinat: 4.6112, 96.9230&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;" vertex="1" parent="1">
+          <mxGeometry x="366" y="518" width="266" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="40" value="&lt;b&gt;Danau Lut Tawar&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#5A6B64'&gt;Wisata Alam &amp;amp; Dataran Tinggi&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontColor=#1E2A26;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="366" y="550" width="266" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="41" value="TIKET MASUK: &lt;b style='color:#1F5E4D'&gt;Gratis&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="366" y="592" width="130" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="42" value="JAM: 24 Jam (06.30-18.00)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="502" y="592" width="130" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="43" value="• Ada Musala &amp;nbsp;&amp;nbsp;&amp;nbsp; • Ada Toilet&lt;br&gt;• Area Parkir &amp;nbsp;&amp;nbsp;&amp;nbsp; • Akses Mobil&lt;br&gt;• Ramah Keluarga" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontColor=#1E2A26;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="366" y="632" width="266" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="44" value="Lihat Panduan &amp;rarr;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E2A26;strokeColor=#1E2A26;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="366" y="686" width="178" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="45" value="Pin Peta" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="552" y="686" width="80" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="46" value="Simpan ke Daftar Kunjungan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="366" y="720" width="266" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="47" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="56" y="770" width="286" height="286" as="geometry" />
+        </mxCell>
+        <mxCell id="48" value="HEADER #EDF2EF (atau Foto 16:9 jika ada)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="66" y="780" width="266" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="49" value="&lt;b style='color:#1F5E4D;font-size:8.5px'&gt;03 · KOTA BANDA ACEH&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:8.5px;color:#5A6B64'&gt;Koordinat: 5.5536, 95.3172&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;" vertex="1" parent="1">
+          <mxGeometry x="66" y="818" width="266" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="50" value="&lt;b&gt;Masjid Raya Baiturrahman&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#5A6B64'&gt;Wisata Religi&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontColor=#1E2A26;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="66" y="850" width="266" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="51" value="TIKET MASUK: &lt;b style='color:#1F5E4D'&gt;Gratis&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="66" y="892" width="130" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="52" value="JAM: 04.30 - 22.00 WIB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="202" y="892" width="130" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="53" value="• Ada Musala &amp;nbsp;&amp;nbsp;&amp;nbsp; • Ada Toilet&lt;br&gt;• Area Parkir &amp;nbsp;&amp;nbsp;&amp;nbsp; • Akses Mobil&lt;br&gt;• Ramah Keluarga" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontColor=#1E2A26;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="66" y="932" width="266" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="54" value="Lihat Panduan &amp;rarr;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E2A26;strokeColor=#1E2A26;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="66" y="986" width="178" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="55" value="Pin Peta" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="252" y="986" width="80" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="56" value="Simpan ke Daftar Kunjungan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="66" y="1020" width="266" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="57" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="356" y="770" width="286" height="286" as="geometry" />
+        </mxCell>
+        <mxCell id="58" value="HEADER #EDF2EF (atau Foto 16:9 jika ada)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="366" y="780" width="266" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="59" value="&lt;b style='color:#1F5E4D;font-size:8.5px'&gt;04 · KOTA BANDA ACEH&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:8.5px;color:#5A6B64'&gt;Koordinat: 5.5478, 95.3152&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;" vertex="1" parent="1">
+          <mxGeometry x="366" y="818" width="266" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="60" value="&lt;b&gt;Museum Tsunami Aceh&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#5A6B64'&gt;Wisata Sejarah &amp;amp; Tsunami&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontColor=#1E2A26;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="366" y="850" width="266" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="61" value="TIKET MASUK: &lt;b style='color:#1F5E4D'&gt;Rp 5.000&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="366" y="892" width="130" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="62" value="JAM: Sabtu-Kamis 09.00-16.00" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="502" y="892" width="130" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="63" value="• Ada Musala &amp;nbsp;&amp;nbsp;&amp;nbsp; • Ada Toilet&lt;br&gt;• Area Parkir &amp;nbsp;&amp;nbsp;&amp;nbsp; • Akses Mobil&lt;br&gt;• Ramah Keluarga" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontColor=#1E2A26;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="366" y="932" width="266" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="64" value="Lihat Panduan &amp;rarr;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E2A26;strokeColor=#1E2A26;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="366" y="986" width="178" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="65" value="Pin Peta" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="552" y="986" width="80" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="66" value="Tersimpan di Daftar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F5E4D;strokeColor=#1F5E4D;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="366" y="1020" width="266" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="67" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="664" y="470" width="430" height="586" as="geometry" />
+        </mxCell>
+        <mxCell id="68" value="&lt;b&gt;Peta Lokasi Interaktif&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9.5px;color:#5A6B64'&gt;PETA SEBARAN ACEH (lg:sticky lg:top-20)&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontColor=#1E2A26;fontSize=11.5;" vertex="1" parent="1">
+          <mxGeometry x="678" y="480" width="290" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="69" value="8 pin" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="484" width="58" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="70" value="Semua Hasil" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F5E4D;strokeColor=#1F5E4D;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="678" y="526" width="76" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="71" value="Banda Aceh" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="760" y="526" width="74" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="72" value="Sabang (Iboih)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="840" y="526" width="88" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="73" value="Aceh Besar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="934" y="526" width="72" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="74" value="Takengon" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="526" width="66" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="75" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="678" y="564" width="402" height="438" as="geometry" />
+        </mxCell>
+        <mxCell id="76" value="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#1F5E4D;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="725" y="595" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="77" value="2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#1F5E4D;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="755" y="650" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="78" value="3" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#1F5E4D;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="785" y="695" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="79" value="4" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#1F5E4D;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="965" y="860" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="80" value="&lt;b&gt;Pantai Iboih&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#1F5E4D'&gt;KOTA SABANG&lt;/font&gt;&lt;br&gt;Tiket: Gratis masuk pantai...&lt;br&gt;&lt;font style='color:#1F5E4D'&gt;&lt;b&gt;[Lihat Panduan]&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="795" y="585" width="225" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="81" value="Tile OpenStreetMap Aceh · Tinggi desktop lg:h-[520px]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#5A6B64;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="678" y="1012" width="402" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="82" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4F6F4;strokeColor=#A8B8B0;strokeWidth=1.8;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="105" width="340" height="590" as="geometry" />
+        </mxCell>
+        <mxCell id="83" value="MOBILE VIEW (&amp;lt; 768px · md)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1E2A26;strokeColor=#1E2A26;fontColor=#FFFFFF;fontSize=11;align=left;spacingLeft=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="105" width="340" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="84" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="149" width="308" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="85" value="&lt;b&gt;VisitAceh Guide&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontColor=#1E2A26;fontSize=11.5;" vertex="1" parent="1">
+          <mxGeometry x="1170" y="157" width="150" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="86" value="[ 2 ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1368" y="157" width="52" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="87" value="=" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="1428" y="157" width="30" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="88" value="&lt;b&gt;Direktori Lapangan · Aceh&lt;/b&gt;&lt;br&gt;Destinasi: 8 · Wilayah: 4 · Disimpan: 2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="200" width="308" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="89" value="&lt;b&gt;Saring Destinasi &amp;amp; Fasilitas&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="252" width="232" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="90" value="Filter" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1401" y="252" width="68" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="91" value="Daftar &amp;amp; Peta" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F5E4D;strokeColor=#1F5E4D;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="294" width="100" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="92" value="Daftar (8)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="1265" y="294" width="100" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="93" value="Peta (8)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="1369" y="294" width="100" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="94" value="&lt;b&gt;Peta Lokasi Interaktif (order-1 di Mobile)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#5A6B64'&gt;[Semua Hasil] [Banda Aceh] [Sabang (Iboih)] &amp;rarr; scroll&lt;br&gt;Kanvas Peta h-[300px] · 8 pin Leaflet.js&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="332" width="308" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="95" value="&lt;b&gt;01 · Bukit Pantan Terong&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#5A6B64'&gt;Kab. Aceh Tengah · Rp 10.000 · 05.30-18.00&lt;br&gt;• Ada Musala · Ada Toilet · Parkir · Mobil&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="476" width="308" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="96" value="Lihat Panduan &amp;rarr;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E2A26;strokeColor=#1E2A26;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="568" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="97" value="Pin Peta" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1379" y="568" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="98" value="Tersimpan di Daftar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F5E4D;strokeColor=#1F5E4D;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="606" width="308" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="99" value="Museum Tsunami Aceh ditambahkan ke Daftar Kunjungan Saya." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E2A26;strokeColor=#1E2A26;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="644" width="308" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="100" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4F6F4;strokeColor=#A8B8B0;strokeWidth=1.8;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="710" width="575" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="101" value="MODAL SLIDE-OVER · #visit-list-modal (layouts/app.blade.php)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1E2A26;strokeColor=#1E2A26;fontColor=#FFFFFF;fontSize=11;align=left;spacingLeft=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="710" width="575" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="102" value="&lt;font style='font-size:8.5px;color:#5A6B64'&gt;CATATAN PERJALANAN&lt;/font&gt;&lt;br&gt;&lt;b&gt;Daftar Kunjungan Saya&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="754" width="460" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="103" value="X" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1632" y="754" width="72" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="104" value="&lt;font style='font-size:8.5px;color:#5A6B64'&gt;KABUPATEN ACEH TENGAH&lt;/font&gt;&lt;br&gt;&lt;b&gt;Bukit Pantan Terong&lt;/b&gt; · &lt;font style='color:#1F5E4D'&gt;&lt;b&gt;Buka Panduan &amp;rarr;&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="804" width="410" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="105" value="&lt;b&gt;Rp 10.000&lt;/b&gt;&lt;br&gt;&lt;font style='color:#9E3F3B;font-size:9px'&gt;Hapus&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1581" y="804" width="123" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="106" value="&lt;font style='font-size:8.5px;color:#5A6B64'&gt;KOTA BANDA ACEH&lt;/font&gt;&lt;br&gt;&lt;b&gt;Museum Tsunami Aceh&lt;/b&gt; · &lt;font style='color:#1F5E4D'&gt;&lt;b&gt;Buka Panduan &amp;rarr;&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="856" width="410" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="107" value="&lt;b&gt;Rp 5.000&lt;/b&gt;&lt;br&gt;&lt;font style='color:#9E3F3B;font-size:9px'&gt;Hapus&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1581" y="856" width="123" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="108" value="TOTAL ESTIMASI TIKET: &lt;b style='font-size:13px;color:#1F5E4D'&gt;Rp 15.000&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:8.5px;color:#5A6B64'&gt;Estimasi tiket masuk standar domestik (di luar parkir atau sewa perahu opsional).&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2EF;strokeColor=#DCE4DF;strokeWidth=1;fontColor=#1E2A26;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="912" width="543" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="109" value="Lihat Daftar Lengkap" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F5E4D;strokeColor=#1F5E4D;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1161" y="970" width="395" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="110" value="Kosongkan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DCE4DF;strokeWidth=1.2;fontColor=#1E2A26;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="1566" y="970" width="138" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
